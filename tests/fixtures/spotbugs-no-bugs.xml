@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BugCollection version="4.7.3" sequence="0" timestamp="1700000000000" analysisTimestamp="1700000000000" release="">
+  <Project projectName="TestProject">
+    <SrcDir>/src/main/java</SrcDir>
+  </Project>
+  <BugInstance/>
+  <Errors errors="0" missingClasses="0"/>
+  <FindBugsSummary timestamp="Mon, 13 Nov 2023 00:00:00 +0000" total_classes="1" referenced_classes="1" total_bugs="0" total_size="100" num_packages="1" cpu_seconds="1.00" clock_seconds="1.00" peak_mbytes="50.00" alloc_mbytes="100.00" gc_seconds="0.00" priority_1="0" priority_2="0" priority_3="0">
+    <PackageStats package="com.example" total_bugs="0" total_types="1" total_size="100" priority_1="0" priority_2="0" priority_3="0"/>
+  </FindBugsSummary>
+  <ClassFeatures/>
+  <History/>
+</BugCollection>
