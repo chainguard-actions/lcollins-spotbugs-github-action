@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v4.0.0 | [`v4.0.0`](https://github.com/chainguard-actions/lcollins-spotbugs-github-action/tree/v4.0.0) | [`752c73e`](https://github.com/lcollins/spotbugs-github-action/commit/752c73ead50187d064ec504d18d6950be9beca53) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v4.0.0 | [`v4.0.0`](https://github.com/chainguard-actions/lcollins-spotbugs-github-action/tree/v4.0.0) | [`752c73e`](https://github.com/lcollins/spotbugs-github-action/commit/752c73ead50187d064ec504d18d6950be9beca53) | [`HARDENING.md`](https://github.com/chainguard-actions/lcollins-spotbugs-github-action/blob/v4.0.0/HARDENING.md) |
 
 ## Privacy
 
